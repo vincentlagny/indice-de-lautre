@@ -14,3 +14,7 @@
 - Pour chaque version, actualiser la liste de précache et la version de CACHE dans sw.js. Ne jamais effacer les sauvegardes localStorage lors d’une mise à jour du service worker. Ne mettre en cache que les ressources du jeu.
 - Prévoir le jeu hors ligne après chargement complet, l’aide à l’installation et la migration manuelle des sauvegardes Safari vers l’app iOS. Ne pas garantir une conservation permanente.
 - Tester installation iOS/Android, mise à jour, hors ligne et reprise après fermeture sur appareils réels.
+
+## Affectation du personnage
+- Un seul personnage par espace de stockage du jeu. Demander une confirmation explicite avant la première affectation, puis conserver le rôle dans la clé globale indice-de-lautre:character:v1. À chaque ouverture, reprendre directement son terminal. Aucun changement de personnage dans l’interface.
+- Migrer les joueurs du prototype qui disposent déjà d’un rôle enregistré (clé P00 last) sans perdre leur progression. La réinitialisation de la progression ne supprime pas l’affectation. Le verrou est local, non une authentification ; ne pas promettre qu’il résiste à l’effacement des données du navigateur.
