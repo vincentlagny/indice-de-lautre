@@ -7,3 +7,10 @@
 - Vérifier les deux parcours, les erreurs, le mobile, le clavier et la reprise avant publication. Ne pas affirmer qu’un test ou déploiement a réussi sans vérification.
 - Les références géographiques réelles sont publiques et vérifiées, les affaires et personnages fictifs. Respecter les licences et prévoir un secours pour les recherches externes.
 - Maintenir un journal des décisions et des commits dans la documentation de projet privée. Ne pas exposer les liens privés ou informations personnelles dans ce dépôt.
+
+## PWA
+- Concevoir mobile-first : iPhone/Android, affichage standalone, safe areas, zones tactiles 44 px, formulaires lisibles, clavier et accessibilité.
+- Préserver manifest.webmanifest et les icônes PNG locales. Garder les chemins relatifs pour GitHub Pages.
+- Pour chaque version, actualiser la liste de précache et la version de CACHE dans sw.js. Ne jamais effacer les sauvegardes localStorage lors d’une mise à jour du service worker. Ne mettre en cache que les ressources du jeu.
+- Prévoir le jeu hors ligne après chargement complet, l’aide à l’installation et la migration manuelle des sauvegardes Safari vers l’app iOS. Ne pas garantir une conservation permanente.
+- Tester installation iOS/Android, mise à jour, hors ligne et reprise après fermeture sur appareils réels.
