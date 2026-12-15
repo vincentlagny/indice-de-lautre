@@ -1,1 +1,12 @@
-# indice-de-lautre
+# L’Indice de l’autre
+
+Jeu d’enquête coopératif fictif, deux joueurs. Prototype 0.1 : P00, Le pli anonyme.
+
+## Jouer
+Ouvrir index.html dans un navigateur moderne ou publier sur GitHub Pages depuis main, dossier / (root). Aucun serveur ni dépendance. Chaque rôle a sa propre sauvegarde locale. Les joueurs échangent les codes manuellement.
+
+## Recette
+Tester les deux rôles dans deux profils de navigateur, les réponses et codes erronés, la reprise après rechargement, le carnet, l’export/import et la réinitialisation. Ne pas lire le code de l’enquête si vous souhaitez jouer sans connaître les solutions.
+
+## Limites
+Prototype monofichier ; les données et réponses sont inspectables dans le code. Aucune authentification, synchronisation ou IA en direct. Fiction indépendante du NYPD. Ne pas placer de données personnelles ou clés API dans le dépôt.
