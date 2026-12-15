@@ -24,3 +24,7 @@
 - P00 : briefing validé par le bouton de consultation ; pièces validées par le constat individuel ; transmission validée par le rapport commun. Le dossier 001 reste visible et verrouillé tant qu’il n’est pas publié.
 
 - Les services permanents utilisent des pictogrammes neutres avant le titre : carte pliée, carnet avec stylo, disquette. Aucun indicateur de progression sur ces outils.
+
+## Visuels des dossiers
+- Privilégier des documents visuels locaux, accessibles et légers sur téléphone : SVG/HTML pour les pièces, photos compressées lorsque nécessaires. Réutiliser les portraits existants ; éviter les polices et images externes obligatoires.
+- Distinguer visuels d’ambiance et pièces exploitables ; vérifier la cohérence avec les faits, le rôle et les étapes déverrouillées. Conserver un texte lisible de chaque pièce, offrir un agrandissement tactile. Les SVG intégrés à index.html sont inclus dans le précache sans requête additionnelle.
