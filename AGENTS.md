@@ -28,3 +28,6 @@
 ## Visuels des dossiers
 - Privilégier des documents visuels locaux, accessibles et légers sur téléphone : SVG/HTML pour les pièces, photos compressées lorsque nécessaires. Réutiliser les portraits existants ; éviter les polices et images externes obligatoires.
 - Distinguer visuels d’ambiance et pièces exploitables ; vérifier la cohérence avec les faits, le rôle et les étapes déverrouillées. Conserver un texte lisible de chaque pièce, offrir un agrandissement tactile. Les SVG intégrés à index.html sont inclus dans le précache sans requête additionnelle.
+
+## Clarté des missions
+- Chaque écran annonce l’objectif actuel, les actions concrètes et le prochain écran. Après échange des codes, afficher un briefing de Jack avec les pièces précises à confronter et des raccourcis vers son propre dossier. Distinguer code technique et indice narratif ; ne pas révéler la déduction. Réafficher les consignes lors de la reprise, conserver les sauvegardes. Une étape validée affiche un bouton explicite pour poursuivre.
