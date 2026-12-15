@@ -18,3 +18,7 @@
 ## Affectation du personnage
 - Un seul personnage par espace de stockage du jeu. Demander une confirmation explicite avant la première affectation, puis conserver le rôle dans la clé globale indice-de-lautre:character:v1. À chaque ouverture, reprendre directement son terminal. Aucun changement de personnage dans l’interface.
 - Migrer les joueurs du prototype qui disposent déjà d’un rôle enregistré (clé P00 last) sans perdre leur progression. La réinitialisation de la progression ne supprime pas l’affectation. Le verrou est local, non une authentification ; ne pas promettre qu’il résiste à l’effacement des données du navigateur.
+
+## États des étapes
+- Coche verte : étape terminée. Sablier : étape accessible et en cours. Verrou : étape indisponible, non cliquable. Les étapes terminées restent consultables ; carte, carnet et sauvegarde restent libres.
+- P00 : briefing validé par le bouton de consultation ; pièces validées par le constat individuel ; transmission validée par le rapport commun. Le dossier 001 reste visible et verrouillé tant qu’il n’est pas publié.

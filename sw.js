@@ -1,6 +1,6 @@
 "use strict";
 const PREFIX="indice-de-lautre-";
-const CACHE=PREFIX+"v0.4";
+const CACHE=PREFIX+"v0.5";
 const ROOT=new URL("./",self.location.href);
 const FILES=["./","index.html","manifest.webmanifest","assets/brooklyn.jpg","assets/bennett.jpg","assets/carter.jpg","assets/morgan.jpg","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(new URL(path,ROOT),{cache:"reload"}))))));
