@@ -31,3 +31,7 @@
 
 ## Clarté des missions
 - Chaque écran annonce l’objectif actuel, les actions concrètes et le prochain écran. Après échange des codes, afficher un briefing de Jack avec les pièces précises à confronter et des raccourcis vers son propre dossier. Distinguer code technique et indice narratif ; ne pas révéler la déduction. Réafficher les consignes lors de la reprise, conserver les sauvegardes. Une étape validée affiche un bouton explicite pour poursuivre.
+
+## Dossier 001
+- Le dossier 001 s’ouvre après P00 (ou reprend une sauvegarde 001 existante). Les deux progressions restent séparées. La clé d’affectation du rôle ne change pas. Le moteur et les données de l’affaire résident dans cases/ ; les scripts sont précachés. La bible secrète et les corrigés éditoriaux restent dans le Drive privé. Le code public est inspectable, ne pas prétendre à une confidentialité technique.
+- Cinq chapitres, deux parcours de quatre pièces chacun, constat individuel, code du partenaire, deux déductions communes, bilan final. Déverrouiller séquentiellement, garder les anciennes pièces consultables et les outils permanents disponibles. Toute recherche externe a un secours interne. Réponse et code normalisés ; valider les parcours et les sauvegardes avant chaque livraison. Conserver le cache cohérent avec les fichiers HTML/JS.
