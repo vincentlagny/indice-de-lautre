@@ -35,3 +35,6 @@
 ## Dossier 001
 - Le dossier 001 s’ouvre après P00 (ou reprend une sauvegarde 001 existante). Les deux progressions restent séparées. La clé d’affectation du rôle ne change pas. Le moteur et les données de l’affaire résident dans cases/ ; les scripts sont précachés. La bible secrète et les corrigés éditoriaux restent dans le Drive privé. Le code public est inspectable, ne pas prétendre à une confidentialité technique.
 - Cinq chapitres, deux parcours de quatre pièces chacun, constat individuel, code du partenaire, deux déductions communes, bilan final. Déverrouiller séquentiellement, garder les anciennes pièces consultables et les outils permanents disponibles. Toute recherche externe a un secours interne. Réponse et code normalisés ; valider les parcours et les sauvegardes avant chaque livraison. Conserver le cache cohérent avec les fichiers HTML/JS.
+
+## Dossier 002
+- Troisième aventure après P00 et 001. Branche de préparation dossier-002. Sauvegarde 002 séparée, retour et reprise sans modifier le rôle. Ouvrir depuis le bilan 001 ou le commissariat lorsque 001 est terminé. Cinq chapitres avec scènes, transitions et cliffhangers ; visuels vectoriels locaux et plans de secours. Les photographies réalistes et la recette sur téléphone restent à faire avant publication. Aucun corrigé éditorial dans GitHub.
