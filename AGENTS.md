@@ -26,6 +26,7 @@
 - Les services permanents utilisent des pictogrammes neutres avant le titre : carte pliée, carnet avec stylo, disquette. Aucun indicateur de progression sur ces outils.
 
 ## Visuels des dossiers
+- Sur l’accueil du commissariat, toutes les couvertures d’enquête utilisent la classe commune case-card et le même format responsive, indépendamment de leur état de verrouillage. Conserver les photographies d’ambiance propres à chaque affaire.
 - Privilégier des documents visuels locaux, accessibles et légers sur téléphone : SVG/HTML pour les pièces, photos compressées lorsque nécessaires. Réutiliser les portraits existants ; éviter les polices et images externes obligatoires.
 - Distinguer visuels d’ambiance et pièces exploitables ; vérifier la cohérence avec les faits, le rôle et les étapes déverrouillées. Conserver un texte lisible de chaque pièce, offrir un agrandissement tactile. Les SVG intégrés à index.html sont inclus dans le précache sans requête additionnelle.
 

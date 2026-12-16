@@ -16,3 +16,6 @@ Troisième enquête disponible après la clôture du dossier 001. Nouveaux visue
 
 ## Version 1.1.1
 La couverture du dossier 002, Les empreintes du papier, utilise une photographie d’ambiance locale déjà précachée. Le titre est harmonisé dans le terminal, les chapitres et le passage depuis le dossier 001. Aucune modification des sauvegardes ni du scénario.
+
+## Version 1.1.2
+Les couvertures des dossiers 001 et 002 partagent le même format responsive sur le commissariat, y compris lorsqu’elles sont verrouillées. Photos et progressions inchangées.
