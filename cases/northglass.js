@@ -54,7 +54,7 @@ function mount(opts){
   app.querySelectorAll("[data-ctab]").forEach(b=>b.onclick=()=>{if(!b.disabled)go(b.dataset.ctab)});
   const v=el("erView");
   if(s.tab==="brief"){
-   v.innerHTML='<section class="panel">'+author("Chapitre "+(i+1)+" · Briefing")+'<h2>'+escapeHTML(c.title)+'</h2>'+(V?V.figure(c.scene):'')+'<p>'+escapeHTML(c.brief)+'</p><div class="mission-guide"><h3>Ta mission personnelle</h3><p>'+escapeHTML(side.mission)+'</p><ol><li>Lis les quatre pièces de ton dossier, puis valide ton constat.</li><li>Échange ton code avec '+partner+'. Le code ne remplace pas vos indices.</li><li>Lis le briefing de coopération. Comparez vos dossiers et répondez aux deux questions communes.</li></ol></div><button id="erBegin">'+(x.brief?"Consulter mes pièces":"Prendre connaissance de la mission")+'</button></section>';
+   v.innerHTML='<section class="panel">'+author("Chapitre "+(i+1)+" · Briefing")+'<h2>'+escapeHTML(c.title)+'</h2>'+(V?V.figure(c.scene):'')+(i>0?'<details class="mission-guide"><summary>Précédemment</summary><p>'+escapeHTML(D.chapters[i-1].next)+'</p></details>':'')+'<p>'+escapeHTML(c.brief)+'</p><div class="mission-guide"><h3>Ta mission personnelle</h3><p>'+escapeHTML(side.mission)+'</p><ol><li>Lis les quatre pièces de ton dossier, puis valide ton constat.</li><li>Échange ton code avec '+partner+'. Le code ne remplace pas vos indices.</li><li>Lis le briefing de coopération. Comparez vos dossiers et répondez aux deux questions communes.</li></ol></div><button id="erBegin">'+(x.brief?"Consulter mes pièces":"Prendre connaissance de la mission")+'</button></section>';
    bind("erBegin",()=>{x.brief=true;go("evidence")});
   }
   if(s.tab==="evidence"){
