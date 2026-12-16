@@ -19,3 +19,6 @@ La couverture du dossier 002, Les empreintes du papier, utilise une photographie
 
 ## Version 1.1.2
 Les couvertures des dossiers 001 et 002 partagent le même format responsive sur le commissariat, y compris lorsqu’elles sont verrouillées. Photos et progressions inchangées.
+
+## Version 1.1.3
+Le pli anonyme (dossier 000, identifiant interne P00) adopte la même couverture compacte que 001 et 002. Le briefing complet reste accessible dans un onglet dédié ; les règles de progression et sauvegardes sont inchangées.

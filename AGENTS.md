@@ -21,7 +21,7 @@
 
 ## États des étapes
 - Coche verte : étape terminée. Sablier : étape accessible et en cours. Verrou : étape indisponible, non cliquable. Les étapes terminées restent consultables ; carte, carnet et sauvegarde restent libres.
-- P00 : briefing validé par le bouton de consultation ; pièces validées par le constat individuel ; transmission validée par le rapport commun. Le dossier 001 reste visible et verrouillé tant qu’il n’est pas publié.
+- P00 : dossier 000 sur le commissariat, identifiant de sauvegarde P00 inchangé ; briefing séparé de la carte d’accueil et validé par le bouton de consultation ; pièces validées par le constat individuel ; transmission validée par le rapport commun. Le dossier 001 reste visible et verrouillé tant qu’il n’est pas publié.
 
 - Les services permanents utilisent des pictogrammes neutres avant le titre : carte pliée, carnet avec stylo, disquette. Aucun indicateur de progression sur ces outils.
 
