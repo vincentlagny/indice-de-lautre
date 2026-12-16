@@ -1,8 +1,8 @@
 "use strict";
 const PREFIX="indice-de-lautre-";
-const CACHE=PREFIX+"v1.1-002";
+const CACHE=PREFIX+"v1.1-002-photo";
 const ROOT=new URL("./",self.location.href);
-const FILES=["./","index.html","manifest.webmanifest","cases/east-river-data.js","cases/east-river.js","cases/northglass-data.js","cases/northglass-visuals.js","cases/northglass.js","assets/brooklyn.jpg","assets/bennett.jpg","assets/carter.jpg","assets/morgan.jpg","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png"];
+const FILES=["./","index.html","manifest.webmanifest","cases/east-river-data.js","cases/east-river.js","cases/northglass-data.js","cases/northglass-visuals.js","cases/northglass.js","assets/brooklyn.jpg","assets/bennett.jpg","assets/carter.jpg","assets/morgan.jpg","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png","assets/002/nora.webp","assets/002/leo.webp","assets/002/ward.webp","assets/002/june.webp","assets/002/mercer.webp","assets/002/guard.webp","assets/002/street.webp","assets/002/interview.webp","assets/002/lab.webp","assets/002/office.webp","assets/002/warehouse.webp","assets/002/avenue.webp"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(new URL(path,ROOT),{cache:"reload"}))))));
 self.addEventListener("activate",event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
 self.addEventListener("message",event=>{if(event.data&&event.data.type==="SKIP_WAITING")self.skipWaiting()});
