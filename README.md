@@ -10,3 +10,6 @@ Tester les deux rôles dans deux profils de navigateur, les réponses et codes e
 
 ## Limites
 Prototype monofichier ; les données et réponses sont inspectables dans le code. Aucune authentification, synchronisation ou IA en direct. Fiction indépendante du NYPD. Ne pas placer de données personnelles ou clés API dans le dépôt.
+
+## Version 1.1
+Troisième enquête disponible après la clôture du dossier 001. Nouveaux visuels locaux, zoom des pièces, aides graduées et recherches géographiques avec plans de secours. Les sauvegardes P00, 001 et 002 restent séparées. La recette automatisée couvre les deux parcours en émulation mobile ; installation et fonctionnement hors connexion sur iPhone/Android physiques à confirmer. Les données de l’enquête sont inspectables dans le code : ne pas les ouvrir en mode joueur.
