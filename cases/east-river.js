@@ -41,6 +41,7 @@ function mount(opts){
  function hintButton(key,q,x){return '<button type="button" class="secondary er-hint" data-hint="'+key+'">Demander un indice à Jack</button><p class="muted" id="hint-'+key+'" aria-live="polite">'+(x.hints.includes(key)?escapeHTML(q.hint):"")+'</p>'}
  function bindHints(x,c,side){app.querySelectorAll("[data-hint]").forEach(b=>b.onclick=()=>{const k=b.dataset.hint;if(!x.hints.includes(k))x.hints.push(k);save();const n=el("hint-"+k);n.textContent=k==="own"?side.own.hint:c.common[Number(k.slice(1))].hint})}
  function render(){
+  document.title="Le silence de l’East River | L’Indice de l’autre";
   const i=s.current,c=D.chapters[i],x=s.chapters[i],side=c[r],partner=names[r==="A"?"B":"A"];
   const steps={brief:x.brief?"done":"active",evidence:x.own?"done":x.brief?"active":"locked",exchange:x.received?"done":x.own?"active":"locked",report:complete(x)?"done":x.received?"active":"locked"};
   if(steps[s.tab]==="locked")s.tab=suggested(x);
@@ -95,7 +96,7 @@ function mount(opts){
    el("erImport").onchange=async e=>{try{const f=e.target.files[0];if(!f||f.size>300000)throw Error();const v=JSON.parse(await f.text());if(v.caseId!=="001"||v.role!==r||!valid(v.state))throw Error();if(confirm("Remplacer la progression du dossier 001 par cette sauvegarde ?")){s=v.state;save();render()}}catch(e){feedback("erImportMsg","Sauvegarde incompatible ou illisible.")}};
   }
   if(s.tab==="summary"){
-   v.innerHTML='<section class="panel">'+author("Rapport de clôture · Dossier 001")+'<h2 class="ok">'+icon("done")+' Affaire résolue</h2><p>'+escapeHTML(D.ending)+'</p><div class="mission-guide"><h3>Votre bilan</h3><p>5 chapitres terminés, 20 pièces dans ton dossier, 10 déductions communes validées. Merci d’avoir travaillé ensemble.</p><p>Tu peux consulter les chapitres terminés, exporter ton dossier ou revenir à l’initiation.</p><div class="next-action"><button id="erSummarySave">Sauvegarder le dossier</button><button id="erSummaryBack" class="secondary">Retour au commissariat</button>'+(typeof opts.next==='function'?'<button id="erNewCase">Ouvrir le dossier suivant</button>':'')+'</div></div></section>';
+   v.innerHTML='<section class="panel">'+author("Rapport de clôture · Dossier 001")+'<h2 class="ok">'+icon("done")+' Affaire résolue</h2><p>'+escapeHTML(D.ending)+'</p><div class="mission-guide"><h3>Votre bilan</h3><p>5 chapitres terminés, 20 pièces dans ton dossier, 10 déductions communes validées. Merci d’avoir travaillé ensemble.</p><p>Tu peux consulter les chapitres terminés, exporter ton dossier ou revenir à l’initiation.</p><div class="next-action"><button id="erSummarySave">Sauvegarder le dossier</button><button id="erSummaryBack" class="secondary">Retour au commissariat</button>'+(typeof opts.next==='function'?'<button id="erNewCase">Ouvrir '+escapeHTML(window.Northglass?.title||"Les empreintes du papier")+'</button>':'')+'</div></div></section>';
    bind("erSummarySave",()=>go("save"));bind("erNewCase",()=>{clearActive();opts.next()});bind("erSummaryBack",()=>{clearActive();opts.back()});
   }
   if(s.closed&&s.tab!=="summary"){const b=document.createElement("button");b.className="secondary";b.textContent="Consulter le bilan final";b.onclick=()=>go("summary");v.appendChild(b)}

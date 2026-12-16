@@ -5,6 +5,7 @@ const D=window.NORTHGLASS_DATA;
 if(!D||!Array.isArray(D.chapters)||D.chapters.length!==5)return;
 const PREFIX="indice-de-lautre:002:v1:",ACTIVE="indice-de-lautre:active-case:v1";
 const V=window.NGVisual;
+const CASE_TITLE="Les empreintes du papier";
 const names={A:"Thomas Bennett",B:"Emily Carter"};
 const portrait={A:"bennett",B:"carter"};
 const escapeHTML=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -43,13 +44,14 @@ function mount(opts){
  function hintButton(key,q,x){const hs=hintTexts(q),lv=Math.min(hintLevel(x,key),hs.length);return '<button type="button" class="secondary er-hint" data-hint="'+key+'" '+(lv>=hs.length?'disabled':'')+'>'+(lv>=hs.length?'Tous les indices consultés':lv?'Indice suivant ('+(lv+1)+'/'+hs.length+')':'Demander un indice à Jack')+'</button><div class="muted" id="hint-'+key+'" aria-live="polite">'+hs.slice(0,lv).map((t,i)=>'<p><strong>Indice '+(i+1)+'/'+hs.length+' :</strong> '+escapeHTML(t)+'</p>').join("")+'</div>'}
  function bindHints(x,c,side){app.querySelectorAll("[data-hint]").forEach(b=>b.onclick=()=>{const k=b.dataset.hint,q=k==="own"?side.own:c.common[Number(k.slice(1))],hs=hintTexts(q),lv=Math.min(hintLevel(x,k)+1,hs.length);if(!x.hints.includes(k))x.hints.push(k);if(!x.hintLevels)x.hintLevels={};x.hintLevels[k]=lv;save();const n=el("hint-"+k);n.innerHTML=hs.slice(0,lv).map((t,i)=>'<p><strong>Indice '+(i+1)+'/'+hs.length+' :</strong> '+escapeHTML(t)+'</p>').join("");b.disabled=lv>=hs.length;b.textContent=b.disabled?"Tous les indices consultés":"Indice suivant ("+(lv+1)+"/"+hs.length+")"})}
  function render(){
+  document.title=CASE_TITLE+" | L’Indice de l’autre";
   const i=s.current,c=D.chapters[i],x=s.chapters[i],side=c[r],partner=names[r==="A"?"B":"A"];
   const steps={brief:x.brief?"done":"active",evidence:x.own?"done":x.brief?"active":"locked",exchange:x.received?"done":x.own?"active":"locked",report:complete(x)?"done":x.received?"active":"locked"};
   if(steps[s.tab]==="locked")s.tab=suggested(x);
   if(s.tab==="summary"&&!s.chapters.every(complete))s.tab=suggested(x);
   const completed=s.chapters.filter(complete).length;
   const n=s.chapters.reduce((a,b)=>a+Number(b.brief)+Number(b.own)+Number(b.received)+b.common.filter(Boolean).length,0);
-  app.innerHTML='<div class="terminal-id"><img class="portrait" src="assets/'+portrait[r]+'.jpg" alt="" width="64" height="64"><div><div class="eyebrow">Terminal personnel · Dossier 002</div><h2 style="margin:5px 0">'+names[r]+'</h2></div></div><div class="er-case-title"><div class="eyebrow">AFFAIRE 002 · MANHATTAN</div><h1>Les empreintes du papier</h1><p class="muted">'+completed+' / 5 chapitres terminés</p><div class="progress" aria-label="Progression '+n+' sur 25"><span style="width:'+n/25*100+'%"></span></div></div>'+
+  app.innerHTML='<div class="terminal-id"><img class="portrait" src="assets/'+portrait[r]+'.jpg" alt="" width="64" height="64"><div><div class="eyebrow">Terminal personnel · Dossier 002</div><h2 style="margin:5px 0">'+names[r]+'</h2></div></div><div class="er-case-title"><div class="eyebrow">AFFAIRE 002 · MANHATTAN</div><h1>'+escapeHTML(CASE_TITLE)+'</h1><p class="muted">'+completed+' / 5 chapitres terminés</p><div class="progress" aria-label="Progression '+n+' sur 25"><span style="width:'+n/25*100+'%"></span></div></div>'+
   '<details class="er-chapter-list" '+(s.tab==="summary"?'open':'')+'><summary>Chapitre '+(i+1)+' / 5 · '+escapeHTML(c.title)+'</summary><div class="er-chapter-grid">'+D.chapters.map((ch,j)=>'<button type="button" class="secondary" data-chapter="'+j+'" '+(unlocked(s,j)?'':'disabled')+' aria-current="'+(j===i)+'">'+icon(stateFor(s,j))+' '+(j+1)+'. '+(unlocked(s,j)?escapeHTML(ch.title):"Chapitre verrouillé")+'</button>').join("")+'</div></details>'+
   '<nav aria-label="Services du dossier">'+navButton("brief","Briefing",steps.brief)+navButton("evidence","Pièces à conviction",steps.evidence)+navButton("exchange","Transmission",steps.exchange)+navButton("report","Rapport commun",steps.report)+navButton("map","Carte",null)+navButton("notes","Carnet",null)+navButton("save","Sauvegarde",null)+'</nav><div class="step-legend"><span>'+icon("done")+' Terminée</span><span>'+icon("active")+' En cours</span><span>'+icon("locked")+' Verrouillée</span></div><section id="erView"></section>';
   app.querySelectorAll("[data-chapter]").forEach(b=>b.onclick=()=>{const j=Number(b.dataset.chapter);if(!unlocked(s,j))return;s.current=j;s.tab=suggested(s.chapters[j]);save();render()});
@@ -106,5 +108,5 @@ function mount(opts){
  }
  save();render();
 }
-window.Northglass={mount,active,exists,clearActive,logic:{fresh,valid,unlocked,complete,accepts,hash,suggested}};
+window.Northglass={title:CASE_TITLE,mount,active,exists,clearActive,logic:{fresh,valid,unlocked,complete,accepts,hash,suggested}};
 })();

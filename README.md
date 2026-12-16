@@ -13,3 +13,6 @@ Prototype monofichier ; les données et réponses sont inspectables dans le code
 
 ## Version 1.1
 Troisième enquête disponible après la clôture du dossier 001. Nouveaux visuels locaux, zoom des pièces, aides graduées et recherches géographiques avec plans de secours. Les sauvegardes P00, 001 et 002 restent séparées. La recette automatisée couvre les deux parcours en émulation mobile ; installation et fonctionnement hors connexion sur iPhone/Android physiques à confirmer. Les données de l’enquête sont inspectables dans le code : ne pas les ouvrir en mode joueur.
+
+## Version 1.1.1
+La couverture du dossier 002, Les empreintes du papier, utilise une photographie d’ambiance locale déjà précachée. Le titre est harmonisé dans le terminal, les chapitres et le passage depuis le dossier 001. Aucune modification des sauvegardes ni du scénario.
